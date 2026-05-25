@@ -1,0 +1,16 @@
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.2\18.2\18.2\obj\Debug\18.2.csproj.AssemblyReference.cache
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.2\18.2\18.2\obj\Debug\_18._2.Properties.Resources.resources
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.2\18.2\18.2\obj\Debug\18.2.csproj.GenerateResource.cache
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.2\18.2\18.2\obj\Debug\18.2.csproj.CoreCompileInputs.cache
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.2\18.2\18.2\obj\Debug\_18._1.Form1.resources
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.2\18.2\18.2\bin\Debug\18.2.exe.config
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.2\18.2\18.2\bin\Debug\18.2.exe
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.2\18.2\18.2\bin\Debug\18.2.pdb
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.2\18.2\18.2\bin\Debug\Newtonsoft.Json.Bson.dll
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.2\18.2\18.2\bin\Debug\Newtonsoft.Json.dll
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.2\18.2\18.2\bin\Debug\Newtonsoft.Json.xml
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.2\18.2\18.2\bin\Debug\Newtonsoft.Json.Bson.pdb
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.2\18.2\18.2\bin\Debug\Newtonsoft.Json.Bson.xml
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.2\18.2\18.2\obj\Debug\18.2.csproj.Up2Date
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.2\18.2\18.2\obj\Debug\18.2.exe
+C:\Users\krafi\OneDrive\Desktop\Новая папка (5)\18.2\18.2\18.2\obj\Debug\18.2.pdb
